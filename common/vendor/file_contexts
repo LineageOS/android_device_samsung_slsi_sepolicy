@@ -42,6 +42,7 @@
 /dev/block/platform/.+/by-name/vbmeta               u:object_r:vbmeta_block_device:s0
 
 /dev/esfp[0-9]                               u:object_r:fp_sensor_device:s0
+/dev/goodix_fp                               u:object_r:fp_sensor_device:s0
 /dev/batch_io                                u:object_r:io_device:s0
 /dev/caminfo                                 u:object_r:camera_device:s0
 /dev/dri(/.*)?                               u:object_r:gpu_device:s0
