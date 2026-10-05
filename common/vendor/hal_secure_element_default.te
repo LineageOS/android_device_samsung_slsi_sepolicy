@@ -1,0 +1,4 @@
+# hal_secure_element_default.te
+
+allow hal_secure_element_default secure_element_device:chr_file rw_file_perms;
+wakelock_use(hal_secure_element_default)
