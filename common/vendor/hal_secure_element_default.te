@@ -1,0 +1,3 @@
+# hal_secure_element_default.te
+
+wakelock_use(hal_secure_element_default)
