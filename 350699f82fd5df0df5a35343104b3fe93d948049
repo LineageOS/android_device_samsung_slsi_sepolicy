@@ -16,6 +16,24 @@
       "message": "```suggestion\ncommon: Grant KeyMint create_dir_perms for prov_efs_file\n```",
       "revId": "350699f82fd5df0df5a35343104b3fe93d948049",
       "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "33b61e78_a3b20564",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 4
+      },
+      "lineNbr": 7,
+      "author": {
+        "id": 36705
+      },
+      "writtenOn": "2026-10-06T17:00:19Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "bd85cb94_84a21338",
+      "revId": "350699f82fd5df0df5a35343104b3fe93d948049",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
     }
   ]
 }
