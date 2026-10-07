@@ -4,6 +4,7 @@
 #
 
 # /dev/esfp[0-9]
+# /dev/goodix_fp
 allow hal_fingerprint_default fp_sensor_device:chr_file rw_file_perms;
 
 # /data/vendor/ -> biometrics

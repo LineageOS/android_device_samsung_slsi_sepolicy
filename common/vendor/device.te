@@ -3,9 +3,22 @@
 # SPDX-License-Identifier: Apache-2.0
 #
 
+# DIT
+type dit_device, dev_type;
+
+# GNSS
+type bbd_device, dev_type;
+
+# Fingerprint
+type fp_sensor_device, dev_type;
+
+# Neural Networks
+type npu_device, dev_type;
+
+# Partitions
 type cpefs_block_device, dev_type;
-type efs_block_device, dev_type;
 type dqmdbg_block_device, dev_type;
+type efs_block_device, dev_type;
 type keydata_block_device, dev_type;
 type keyrefuge_block_device, dev_type;
 type modem_block_device, dev_type;
@@ -16,15 +29,20 @@ type slotinfo_block_device, dev_type;
 type steady_block_device, dev_type;
 type vbmeta_block_device, dev_type;
 
-type bbd_device, dev_type;
-type cpu_dma_device, dev_type;
-type dit_device, dev_type;
-type drb_device, dev_type;
-type fp_sensor_device, dev_type;
-type io_device, dev_type;
-type npu_device, dev_type;
+# Power Management Quality of Service
 type pm_qos_device, dev_type;
 type radio_qos_device, dev_type;
-type ssp_device, dev_type;
-type thermal_link_device, dev_type;
+
+# Processor
+type cpu_dma_device, dev_type;
+
+# RIL
+type drb_device, dev_type;
 type vendor_radio_device, dev_type;
+
+# Sensors
+type io_device, dev_type;
+type ssp_device, dev_type;
+
+# Thermal
+type thermal_link_device, dev_type;
