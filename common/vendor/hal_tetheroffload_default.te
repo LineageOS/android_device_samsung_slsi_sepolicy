@@ -16,7 +16,7 @@ allow hal_tetheroffload_default self:{
 
 # Alloc check interface
 allow hal_tetheroffload_default netd:unix_dgram_socket create_socket_perms;
-allow hal_tetheroffload_default netd:unix_dgram_socket {read write};
+allow hal_tetheroffload_default netd:unix_dgram_socket { read write };
 
 # Register to hwbinder service
 add_hwservice(hal_tetheroffload_default, hal_tetheroffload_hwservice)

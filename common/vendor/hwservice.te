@@ -3,4 +3,5 @@
 # SPDX-License-Identifier: Apache-2.0
 #
 
+# Neural Networks
 type hal_vendor_eden_runtime_hwservice, hwservice_manager_type;
