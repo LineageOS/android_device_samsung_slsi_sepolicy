@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "e20c3a66_3bd85a42",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 5
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 34512
+      },
+      "writtenOn": "2026-10-07T12:43:17Z",
+      "side": 1,
+      "message": "Please migrate all of your platform changes to 24.0 no point merging 23.2 this late into the cycle",
+      "revId": "7aae45e758253cfb1b1156a7b7649167eac20a42",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    }
+  ]
+}
