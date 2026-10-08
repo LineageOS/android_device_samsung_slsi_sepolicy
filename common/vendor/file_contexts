@@ -82,10 +82,23 @@
 /dev/ttyBCM[0-9]*                                                                              u:object_r:bbd_device:s0
 
 # Graphics
+/dev/dmabuf_trace                                                                              u:object_r:dmabuf_trace_device:s0
 /dev/dri(/.*)?                                                                                 u:object_r:gpu_device:s0
+/dev/mali0                                                                                     u:object_r:gpu_device:s0
+/sys/devices/platform/(.*)/hiber_exit                                                          u:object_r:sysfs_gpu:s0
+/sys/devices/platform/[^/]+.sgpu                                                               u:object_r:sysfs_gpu:s0
 /vendor/lib(64)?/arm.graphics-V[0-9]*-ndk.so                                                   u:object_r:same_process_hal_file:s0
+/vendor/lib(64)?/hw/android.hardware.graphics.mapper@[0-9].[0-9]-impl-sgr.so                   u:object_r:same_process_hal_file:s0
 /vendor/lib(64)?/hw/gralloc.[a-z0-9_]*.so                                                      u:object_r:same_process_hal_file:s0
-/vendor/lib(64)?/hw/vulkan.mali.so                                                             u:object_r:same_process_hal_file:s0
+/vendor/lib(64)?/hw/vulkan.(mali|samsung).so                                                   u:object_r:same_process_hal_file:s0
+/vendor/lib(64)?/libOpenCL.so                                                                  u:object_r:same_process_hal_file:s0
+/vendor/lib(64)?/libSGPUOpenCL.so                                                              u:object_r:same_process_hal_file:s0
+/vendor/lib(64)?/libdrm.so                                                                     u:object_r:same_process_hal_file:s0
+/vendor/lib(64)?/libdrm_sgpu.so                                                                u:object_r:same_process_hal_file:s0
+/vendor/lib(64)?/libeis_utils.so                                                               u:object_r:same_process_hal_file:s0
+/vendor/lib(64)?/libexynosgraphicbuffer_core.so                                                u:object_r:same_process_hal_file:s0
+/vendor/lib(64)?/libsbwchelper.so                                                              u:object_r:same_process_hal_file:s0
+/vendor/lib(64)?/vendor.samsung_slsi.hardware.SbwcDecompService-V1-ndk.so                      u:object_r:same_process_hal_file:s0
 
 # ION
 /vendor/lib(64)?/libion_exynos.so                                                              u:object_r:same_process_hal_file:s0
@@ -188,6 +201,7 @@
 /vendor/bin/hw/android.hardware.drm@[0-9].[0-9]-service.widevine                               u:object_r:hal_drm_widevine_exec:s0
 /vendor/bin/hw/android.hardware.gatekeeper-service.samsung                                     u:object_r:hal_gatekeeper_default_exec:s0
 /vendor/bin/hw/android.hardware.gnss@[0-9].[0-9]-service.samsung                               u:object_r:hal_gnss_default_exec:s0
+/vendor/bin/hw/android.hardware.graphics.allocator-aidl-service-sgr                            u:object_r:hal_graphics_allocator_default_exec:s0
 /vendor/bin/hw/android.hardware.health-service.samsung                                         u:object_r:hal_health_default_exec:s0
 /vendor/bin/hw/android.hardware.keymaster@[0-9].[0-9]-(service.samsung|tee-service)            u:object_r:hal_keymaster_default_exec:s0
 /vendor/bin/hw/android.hardware.light-service.samsung                                          u:object_r:hal_light_default_exec:s0
@@ -208,6 +222,7 @@
 /vendor/bin/hw/vendor.lineage.touch-service.samsung                                            u:object_r:hal_lineage_touch_default_exec:s0
 /vendor/bin/hw/vendor.samsung.hardware.gnss(@[0-9].[0-9])?-service                             u:object_r:hal_gnss_default_exec:s0
 /vendor/bin/hw/vendor.samsung.hardware.spen-service                                            u:object_r:hal_samsung_spen_default_exec:s0
+/vendor/bin/hw/vendor.samsung_slsi.hardware.SbwcDecompService-service                          u:object_r:hal_sbwcdecomp_default_exec:s0
 /vendor/bin/hw/vendor.samsung_slsi.hardware.eden_runtime@[0-9].[0-9]-service                   u:object_r:hal_vendor_eden_runtime_default_exec:s0
 /vendor/bin/hw/vendor.samsung_slsi.hardware.tetheroffload@[0-9].[0-9]-service                  u:object_r:hal_tetheroffload_default_exec:s0
 

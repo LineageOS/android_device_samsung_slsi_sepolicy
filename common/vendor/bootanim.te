@@ -3,4 +3,5 @@
 # SPDX-License-Identifier: Apache-2.0
 #
 
+allow bootanim graphics_device:chr_file rw_file_perms;
 dontaudit bootanim system_data_file:dir search;
