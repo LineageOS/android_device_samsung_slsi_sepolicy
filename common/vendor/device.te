@@ -16,6 +16,9 @@ type gps_device, dev_type;
 # Fingerprint
 type fp_sensor_device, dev_type;
 
+# Memtrack
+type dmabuf_trace_device, dev_type;
+
 # Neural Networks
 type npu_device, dev_type;
 

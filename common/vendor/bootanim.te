@@ -3,4 +3,8 @@
 # SPDX-License-Identifier: Apache-2.0
 #
 
+allow bootanim graphics_device:chr_file rw_file_perms;
+allow bootanim sysfs_gpu:lnk_file rw_file_perms;
 dontaudit bootanim system_data_file:dir search;
+get_prop(bootanim, vendor_hwc_prop)
+r_dir_file(bootanim, sysfs_gpu)
