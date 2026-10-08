@@ -41,6 +41,7 @@ genfscon sysfs /devices/platform/panel@0/lcd/panel                              
 genfscon sysfs /devices/platform/panel_drv_0/backlight/panel/brightness                                                       u:object_r:sysfs_backlight_writable:s0
 genfscon sysfs /devices/platform/panel_drv_0/backlight/panel/max_brightness                                                   u:object_r:sysfs_backlight_writable:s0
 genfscon sysfs /devices/platform/panel_drv_0/lcd/panel                                                                        u:object_r:sysfs_lcd_writable:s0
+genfscon sysfs /devices/virtual/dqe/dqe/xml                                                                                   u:object_r:sysfs_gpu:s0
 genfscon sysfs /devices/virtual/lcd/panel                                                                                     u:object_r:sysfs_lcd_writable:s0
 
 # Fingerprint
