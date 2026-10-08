@@ -3,6 +3,11 @@
 # SPDX-License-Identifier: Apache-2.0
 #
 
+set_prop(hal_bluetooth_default, vendor_bluetooth_prop)
+
+# Hide ISehBluetooth interface failure
+dontaudit hal_bluetooth_default default_android_hwservice:hwservice_manager find;
+
 # /dev/ttySAC[0-9]
 allow hal_bluetooth_default bt_device:chr_file rw_file_perms;
 
