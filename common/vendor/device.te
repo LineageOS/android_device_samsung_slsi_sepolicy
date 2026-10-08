@@ -52,6 +52,7 @@ type vendor_radio_device, dev_type;
 
 # Sensors
 type io_device, dev_type;
+type range_sensor_device, dev_type;
 type ssp_device, dev_type;
 
 # Thermal
