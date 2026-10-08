@@ -3,6 +3,9 @@
 # SPDX-License-Identifier: Apache-2.0
 #
 
+# Camera
+type jsqz_device, dev_type;
+
 # DIT
 type dit_device, dev_type;
 
