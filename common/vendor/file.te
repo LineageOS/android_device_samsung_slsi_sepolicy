@@ -36,7 +36,6 @@ type wifi_efs_file, file_type;
 type proc_last_kmsg, fs_type, proc_type;
 
 # SOCKETS
-type epicd_socket, file_type, data_file_type;
 type vaultkeeperd_socket, file_type, data_file_type;
 
 ### SYSFS
