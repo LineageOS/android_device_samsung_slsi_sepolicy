@@ -78,8 +78,19 @@ genfscon sysfs /devices/virtual/sec/sec_key                                     
 genfscon sysfs /devices/platform/npu_exynos/version                                                                           u:object_r:sysfs_npu_version:s0
 
 # Power
+genfscon sysfs /devices/platform/17000010.devfreq_mif/devfreq/17000010.devfreq_mif/scaling_devfreq_max                        u:object_r:sysfs_power_writable:s0
+genfscon sysfs /devices/platform/17000010.devfreq_mif/devfreq/17000010.devfreq_mif/scaling_devfreq_min                        u:object_r:sysfs_power_writable:s0
+genfscon sysfs /devices/platform/ems/emstune/req_level                                                                        u:object_r:sysfs_power_writable:s0
+genfscon sysfs /devices/platform/ems/emstune/req_mode                                                                         u:object_r:sysfs_power_writable:s0
+genfscon sysfs /devices/platform/ems/emstune/sched_boost                                                                      u:object_r:sysfs_power_writable:s0
+genfscon sysfs /devices/platform/exynos-ufcc/ucc/cstate_control                                                               u:object_r:sysfs_power_writable:s0
+genfscon sysfs /devices/platform/exynos-ufcc/ucc/cstate_control_level                                                         u:object_r:sysfs_power_writable:s0
 genfscon sysfs /kernel/gpu/gpu_freq_table                                                                                     u:object_r:sysfs_gpu:s0
+genfscon sysfs /kernel/gpu/gpu_ifpo_runtime_control                                                                           u:object_r:sysfs_power_writable:s0
+genfscon sysfs /kernel/gpu/gpu_max_clock                                                                                      u:object_r:sysfs_gpu:s0
 genfscon sysfs /kernel/gpu/gpu_min_clock                                                                                      u:object_r:sysfs_gpu:s0
+genfscon sysfs /kernel/mm/vmscan/am_app_launch                                                                                u:object_r:sysfs_power_writable:s0
+genfscon sysfs /kernel/mm/vmscan/mem_boost_mode_system                                                                        u:object_r:sysfs_power_writable:s0
 genfscon sysfs /power/cpufreq_max_limit                                                                                       u:object_r:sysfs_power_writable:s0
 genfscon sysfs /power/cpufreq_min_limit                                                                                       u:object_r:sysfs_power_writable:s0
 genfscon sysfs /power/cpuhotplug/max_online_cpu                                                                               u:object_r:sysfs_power_writable:s0
