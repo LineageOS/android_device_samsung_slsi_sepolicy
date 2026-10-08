@@ -3,6 +3,13 @@
 # SPDX-License-Identifier: Apache-2.0
 #
 
+allow hal_fingerprint_default efs_file:file read;
+allow hal_fingerprint_default efs_file:dir search;
+allow hal_fingerprint_default sec_efs_file:dir search;
+allow hal_fingerprint_default sec_efs_file:file r_file_perms;
+allow hal_fingerprint_default sysfs_lcd_writable:dir search;
+allow hal_fingerprint_default sysfs_lcd_writable:file r_file_perms;
+
 # /dev/esfp[0-9]
 # /dev/goodix_fp
 allow hal_fingerprint_default fp_sensor_device:chr_file rw_file_perms;
