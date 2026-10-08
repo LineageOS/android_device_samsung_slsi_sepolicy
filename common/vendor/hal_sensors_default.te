@@ -3,6 +3,9 @@
 # SPDX-License-Identifier: Apache-2.0
 #
 
+dontaudit hal_sensors_default default_prop:property_service set;
+unix_socket_connect(hal_sensors_default, property, init)
+
 # /dev/batch_io
 allow hal_sensors_default io_device:chr_file r_file_perms;
 
