@@ -52,6 +52,24 @@
       "parentUuid": "3380b26e_d971aa46",
       "revId": "7aae45e758253cfb1b1156a7b7649167eac20a42",
       "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "4f1a4e31_a6674f59",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 5
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 36705
+      },
+      "writtenOn": "2026-10-14T10:48:00Z",
+      "side": 1,
+      "message": "Nvm I don\u0027t have enough time to get remaining changes ready any time soon. Let\u0027s go with this only for now",
+      "parentUuid": "6079f209_d5c418ce",
+      "revId": "7aae45e758253cfb1b1156a7b7649167eac20a42",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
     }
   ]
 }
