@@ -5,3 +5,6 @@
 
 # Neural Networks
 type hal_vendor_eden_runtime_hwservice, hwservice_manager_type;
+
+# SBWC
+type hal_sbwcdecomp_hwservice, hwservice_manager_type;
