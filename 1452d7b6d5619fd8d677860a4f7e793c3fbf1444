@@ -16,6 +16,24 @@
       "message": "You might want to add all rules required for the real hermesd, not just for the minimal one we have in hw/samsung.",
       "revId": "1452d7b6d5619fd8d677860a4f7e793c3fbf1444",
       "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "568134e4_322bc173",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 36705
+      },
+      "writtenOn": "2026-10-29T18:44:03Z",
+      "side": 1,
+      "message": "Do we care about the proprietary one tho? I\u0027d rather just add \"OSS\" in the commit description.",
+      "parentUuid": "d99776e8_974c4355",
+      "revId": "1452d7b6d5619fd8d677860a4f7e793c3fbf1444",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
     }
   ]
 }
