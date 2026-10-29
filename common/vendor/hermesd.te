@@ -1,0 +1,12 @@
+#
+# SPDX-FileCopyrightText: The LineageOS Project
+# SPDX-License-Identifier: Apache-2.0
+#
+
+type hermesd, domain;
+type hermesd_exec, exec_type, vendor_file_type, file_type;
+
+allow hermesd ssp_device:chr_file rw_file_perms;
+allow hermesd tz_user_device:chr_file rw_file_perms;
+get_prop(hermesd, vendor_tztsdaemon_prop)
+init_daemon_domain(hermesd)
