@@ -73,6 +73,8 @@
 # Fingerprint
 /dev/esfp[0-9]                                                                                 u:object_r:fp_sensor_device:s0
 /dev/goodix_fp                                                                                 u:object_r:fp_sensor_device:s0
+/dev/qbt2000_fd                                                                                u:object_r:fp_sensor_device:s0
+/dev/qbt2000_ipc                                                                               u:object_r:fp_sensor_device:s0
 
 # Firmware
 /vendor/firmware(/.*)?                                                                         u:object_r:vendor_firmware_file:s0
