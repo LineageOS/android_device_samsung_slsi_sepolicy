@@ -4,3 +4,5 @@
 #
 
 allow appdomain sysfs_gpu:dir r_dir_perms;
+allow { appdomain -isolated_app_all } hal_sbwcdecomp_service:service_manager find;
+binder_call(appdomain, hal_sbwcdecomp_default)
