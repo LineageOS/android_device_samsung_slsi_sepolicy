@@ -12,6 +12,8 @@ allow hal_fingerprint_default sysfs_lcd_writable:file r_file_perms;
 
 # /dev/esfp[0-9]
 # /dev/goodix_fp
+# /dev/qbt2000_fd
+# /dev/qbt2000_ipc
 allow hal_fingerprint_default fp_sensor_device:chr_file rw_file_perms;
 
 # /data/vendor/ -> biometrics
