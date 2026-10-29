@@ -10,3 +10,6 @@ vendor.samsung_slsi.hardware.eden_runtime::IEdenruntime                      u:o
 vendor.samsung.hardware.radio.bridge::ISehBridge                             u:object_r:hal_telephony_hwservice:s0
 vendor.samsung.hardware.radio.channel::ISehChannel                           u:object_r:hal_telephony_hwservice:s0
 vendor.samsung.hardware.radio::ISehRadio                                     u:object_r:hal_telephony_hwservice:s0
+
+# SBWC
+vendor.samsung_slsi.hardware.SbwcDecompService::ISbwcDecompService           u:object_r:hal_sbwcdecomp_hwservice:s0

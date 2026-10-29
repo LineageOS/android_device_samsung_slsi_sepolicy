@@ -3,5 +3,7 @@
 # SPDX-License-Identifier: Apache-2.0
 #
 
+allow surfaceflinger hal_sbwcdecomp_service:service_manager find;
+binder_call(surfaceflinger, hal_sbwcdecomp_default)
 get_prop(surfaceflinger, vendor_hwc_prop)
 r_dir_file(surfaceflinger, sysfs_gpu)
