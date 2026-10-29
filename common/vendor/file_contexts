@@ -197,6 +197,7 @@
 # Vendor Services
 /vendor/bin/cass                                                                               u:object_r:cass_exec:s0
 /vendor/bin/cbd                                                                                u:object_r:cbd_exec:s0
+/vendor/bin/hermesd                                                                            u:object_r:hermesd_exec:s0
 /vendor/bin/hw/gps.sh                                                                          u:object_r:gpsd_exec:s0
 /vendor/bin/hw/gpsd                                                                            u:object_r:gpsd_exec:s0
 /vendor/bin/hw/lhd                                                                             u:object_r:lhd_exec:s0
