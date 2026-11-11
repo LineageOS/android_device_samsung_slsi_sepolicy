@@ -6,4 +6,5 @@
 allow hal_keymint_default efs_file:dir search;
 allow hal_keymint_default mnt_vendor_file:dir search;
 allow hal_keymint_default prov_efs_file:dir create_dir_perms;
+allow hal_keymint_default ssp_device:chr_file rw_file_perms;
 r_dir_file(hal_keymint_default, prov_efs_file)

@@ -190,6 +190,9 @@
 # Secure Element
 /dev/p3                                                                                        u:object_r:secure_element_device:s0
 
+# SSP
+/dev/ssp                                                                                       u:object_r:ssp_device:s0
+
 # Thermal
 /dev/thermal(/.*)?                                                                             u:object_r:thermal_link_device:s0
 
