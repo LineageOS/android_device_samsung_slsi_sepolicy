@@ -133,6 +133,7 @@ genfscon sysfs /devices/virtual/sec/tsp/prox_power_off                          
 # Vibrator
 genfscon sysfs /class/timed_output/vibrator/intensity                                                                         u:object_r:sysfs_vibrator:s0
 genfscon sysfs /class/timed_output/vibrator/multi_freq                                                                        u:object_r:sysfs_vibrator:s0
+genfscon sysfs /devices/virtual/sec_vib_inputff/control/use_sep_index                                                         u:object_r:sysfs_vibrator:s0
 genfscon sysfs /devices/virtual/timed_output/vibrator/cp_trigger_index                                                        u:object_r:sysfs_vibrator:s0
 genfscon sysfs /devices/virtual/timed_output/vibrator/intensity                                                               u:object_r:sysfs_vibrator:s0
 genfscon sysfs /devices/virtual/timed_output/vibrator/multi_freq                                                              u:object_r:sysfs_vibrator:s0
