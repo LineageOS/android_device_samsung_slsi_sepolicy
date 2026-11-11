@@ -18,6 +18,24 @@
       "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "a5a1199e_700b8578",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 7,
+      "author": {
+        "id": 36705
+      },
+      "writtenOn": "2026-11-11T18:49:11Z",
+      "side": 1,
+      "message": "Acknowledged, added rules for HIDL SBWC",
+      "parentUuid": "404f2a44_3dc697ea",
+      "revId": "c1039015e9e8a1036fab602e84eb5dc394bbe328",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "d6c8d6a7_f1b63534",
@@ -31,6 +49,24 @@
       "writtenOn": "2026-10-29T18:28:24Z",
       "side": 1,
       "message": "This isn\u0027t related to SBWC, it\u0027s just the SGPU gralloc",
+      "revId": "c1039015e9e8a1036fab602e84eb5dc394bbe328",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "375e655d_7d3ece17",
+        "filename": "common/vendor/file_contexts",
+        "patchSetId": 1
+      },
+      "lineNbr": 206,
+      "author": {
+        "id": 36705
+      },
+      "writtenOn": "2026-11-11T18:49:11Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "d6c8d6a7_f1b63534",
       "revId": "c1039015e9e8a1036fab602e84eb5dc394bbe328",
       "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
     }
