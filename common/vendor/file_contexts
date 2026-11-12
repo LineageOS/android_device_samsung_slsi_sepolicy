@@ -213,3 +213,6 @@
 
 /(vendor|system/vendor)/eden/gpu(/.*)?       u:object_r:vendor_eden_gpu_vendor_file:s0
 /(vendor|system/vendor)/firmware(/.*)?       u:object_r:vendor_firmware_file:s0
+
+# ION
+/dev/ion                                     u:object_r:ion_device:s0
