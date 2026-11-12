@@ -50,6 +50,24 @@
       "message": "https://review.lineageos.org/q/Ic063618d6942a4f6e90dd7e21698e36d14113d06",
       "revId": "e21470c7c72b8ec300247ea65d2b83878c4082d1",
       "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "37725b10_7cdb7842",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 25925
+      },
+      "writtenOn": "2026-11-12T20:35:31Z",
+      "side": 1,
+      "message": "This is intentional, I don\u0027t want to depend on that lineage set of patches since we also don\u0027t need the libion one (as libion_exynos is already used everywhere)",
+      "parentUuid": "007197c8_1699fc96",
+      "revId": "e21470c7c72b8ec300247ea65d2b83878c4082d1",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
     }
   ]
 }
