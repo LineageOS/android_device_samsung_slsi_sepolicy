@@ -68,6 +68,23 @@
       "parentUuid": "007197c8_1699fc96",
       "revId": "e21470c7c72b8ec300247ea65d2b83878c4082d1",
       "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "d7ddb54b_eee32164",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 13648
+      },
+      "writtenOn": "2026-11-12T21:40:00Z",
+      "side": 1,
+      "message": "And why is that that you don\u0027t want to depend on lineage sepolicy?",
+      "revId": "e21470c7c72b8ec300247ea65d2b83878c4082d1",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
     }
   ]
 }
