@@ -154,6 +154,24 @@
       "parentUuid": "d7ddb54b_eee32164",
       "revId": "e21470c7c72b8ec300247ea65d2b83878c4082d1",
       "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "429d845c_226f406f",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 35850
+      },
+      "writtenOn": "2026-11-16T20:01:49Z",
+      "side": 1,
+      "message": "The lineage SEPolicy has more rules than what Exynos needs",
+      "parentUuid": "16347110_785e399a",
+      "revId": "e21470c7c72b8ec300247ea65d2b83878c4082d1",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
     }
   ]
 }
