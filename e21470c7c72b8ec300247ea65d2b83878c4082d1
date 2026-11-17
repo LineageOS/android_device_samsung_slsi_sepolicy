@@ -172,6 +172,24 @@
       "parentUuid": "16347110_785e399a",
       "revId": "e21470c7c72b8ec300247ea65d2b83878c4082d1",
       "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "dc99d886_0d137087",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 36094
+      },
+      "writtenOn": "2026-11-17T18:05:56Z",
+      "side": 1,
+      "message": "Exynos BSP is meant to be compatible with AOSP without any additional dependencies, moving to libion_exynos as legacy libion implementation ensures that.",
+      "parentUuid": "429d845c_226f406f",
+      "revId": "e21470c7c72b8ec300247ea65d2b83878c4082d1",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
     }
   ]
 }
