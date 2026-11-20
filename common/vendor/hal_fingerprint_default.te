@@ -2,6 +2,14 @@
 
 add_hwservice(hal_fingerprint_default, hal_vendor_fingerprint_hwservice)
 
+add_service(hal_fingerprint_default, hal_samsung_fingerprint_service)
+binder_call(hal_fingerprint_default, samsung_biometric_app)
+
+allow hal_fingerprint_default sysfs_lcd_writable:file rw_file_perms;
+allow hal_fingerprint_default sysfs_sec_touchscreen:dir r_dir_perms;
+allow hal_fingerprint_default sysfs_sec_touchscreen:file r_file_perms;
+allow hal_fingerprint_default sysfs_touchscreen_writable:file rw_file_perms;
+
 # /dev/esfp[0-9]
 allow hal_fingerprint_default fp_sensor_device:chr_file rw_file_perms;
 
