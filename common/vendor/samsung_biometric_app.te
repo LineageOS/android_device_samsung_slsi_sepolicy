@@ -1,0 +1,5 @@
+allow samsung_biometric_app sysfs_lcd_writable:dir r_dir_perms;
+allow samsung_biometric_app sysfs_backlight_writable:file r_file_perms;
+
+allow samsung_biometric_app hal_samsung_fingerprint_service:service_manager find;
+binder_call(samsung_biometric_app, hal_fingerprint_default)

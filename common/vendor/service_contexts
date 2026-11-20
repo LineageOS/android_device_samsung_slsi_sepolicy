@@ -1,3 +1,5 @@
+vendor.samsung.hardware.biometrics.fingerprint.ISehFingerprint/default u:object_r:hal_samsung_fingerprint_service:s0
+
 vendor.samsung.hardware.keymint.ISehKeyMintExtension/default        u:object_r:hal_keymint_service:s0
 vendor.samsung.hardware.keymint.ISehKeyMintFactory/default          u:object_r:hal_keymint_service:s0
 
