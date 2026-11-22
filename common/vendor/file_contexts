@@ -1,5 +1,8 @@
 # file_contexts
 
+# ARGOS
+/sys/firmware/devicetree/base/argos/boot_device@[0-9]/(.*) u:object_r:sysfs_argos:s0
+
 ### DATA
 /data/vendor/biometrics(/.*)?                u:object_r:biometrics_vendor_data_file:s0
 /data/vendor/conn(/.*)?                      u:object_r:conn_vendor_data_file:s0
@@ -156,6 +159,7 @@
 /dev/socket/vaultkeeper                      u:object_r:vaultkeeperd_socket:s0
 
 ### VENDOR
+/(vendor|system/vendor)/bin/argosd           u:object_r:argosd_exec:s0
 /(vendor|system/vendor)/bin/cass             u:object_r:cass_exec:s0
 /(vendor|system/vendor)/bin/cbd              u:object_r:cbd_exec:s0
 /(vendor|system/vendor)/bin/secril_config_svc    u:object_r:secril_config_svc_exec:s0
