@@ -1,5 +1,7 @@
 # rild.te
 
+hal_client_domain(rild, hal_audio)
+
 get_prop(rild, vendor_radio_prop)
 
 allow rild block_device:dir search;
